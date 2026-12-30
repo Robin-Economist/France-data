@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "heritage.html",
+    "href": "heritage.html",
+    "title": "Héritage",
+    "section": "",
+    "text": "Moins de 70 000 € : ce que la moitié des gens reçoivent au cours de leur vie. Beaucoup ne reçoivent rien.\n\n\n\n\n\n\n\n\n\n\n\nEnviron 13 millions d’euros : ce que reçoivent les 0,1 % les mieux lotis, soit 180 fois l’héritage médian.\n\n\n\n\n\n\n\n\n\n\n\nÀ peine 10 % : ce que ce top 0,1 % paie en moyenne sur ce qu’il a reçu."
+  },
+  {
+    "objectID": "heritage.html#que-reçoit-on-en-héritage",
+    "href": "heritage.html#que-reçoit-on-en-héritage",
+    "title": "Héritage",
+    "section": "",
+    "text": "Moins de 70 000 € : ce que la moitié des gens reçoivent au cours de leur vie. Beaucoup ne reçoivent rien.\n\n\n\n\n\n\n\n\n\n\n\nEnviron 13 millions d’euros : ce que reçoivent les 0,1 % les mieux lotis, soit 180 fois l’héritage médian.\n\n\n\n\n\n\n\n\n\n\n\nÀ peine 10 % : ce que ce top 0,1 % paie en moyenne sur ce qu’il a reçu."
+  },
+  {
+    "objectID": "heritage.html#que-paie-un-enfant",
+    "href": "heritage.html#que-paie-un-enfant",
+    "title": "Héritage",
+    "section": "Que paie un enfant ?",
+    "text": "Que paie un enfant ?\nAu décès d’un parent, chaque enfant ne paie pas d’impôt sur les premiers 100 000 € qu’il reçoit (l’abattement).\n\nPart taxable = actif successoral taxable – abattement personnel\n\nS’ensuit le barème suivant :\n\n\n\nTranche de la part taxable\nTaux\n\n\n\n\nN’excédant pas 8 072 €\n5 %\n\n\nEntre 8 072 € et 12 109 €\n10 %\n\n\nEntre 12 109 € et 15 932 €\n15 %\n\n\nEntre 15 932 € et 552 324 €\n20 %\n\n\nEntre 552 324 € et 902 838 €\n30 %\n\n\nEntre 902 838 € et 1 805 677 €\n40 %\n\n\nSupérieur à 1 805 677 €\n45 %\n\n\n\n\n\n\n\n\n\nTipExemple : un enfant reçoit 150 000 € d’un parent\n\n\n\nOn retire 100 000 € : il reste 50 000 € taxables. Chaque taux ne s’applique qu’à sa tranche, soit environ 8 200 € d’impôt, c’est-à-dire 5,5 % de la somme reçue."
+  },
+  {
+    "objectID": "heritage.html#sources",
+    "href": "heritage.html#sources",
+    "title": "Héritage",
+    "section": "Sources",
+    "text": "Sources\n\nConseil d’analyse économique, note n° 69, décembre 2021\nMinistère de l’Économie, Droits de succession : que devez-vous payer sur votre part ?"
+  },
+  {
+    "objectID": "retraite.html",
+    "href": "retraite.html",
+    "title": "Retraite",
+    "section": "",
+    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité"
+  },
+  {
+    "objectID": "retraite.html#les-chiffres-en-2025",
+    "href": "retraite.html#les-chiffres-en-2025",
+    "title": "Retraite",
+    "section": "",
+    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité"
+  },
+  {
+    "objectID": "retraite.html#source",
+    "href": "retraite.html#source",
+    "title": "Retraite",
+    "section": "Source",
+    "text": "Source\nCOR, les chiffres-clés du système de retraite"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Accueil",
+    "section": "",
+    "text": "La France comparée aux autres pays, avec les sources.\n\nRetraite\nHéritage"
+  }
+]
