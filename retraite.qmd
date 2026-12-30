@@ -7,12 +7,35 @@ title: "Retraite"
 library(tidyverse)
 ```
 
+::: {.lang-fr}
+
 ## Les chiffres en 2025
 
 - 18,2 millions de retraités
 - Une pension moyenne de 1 790 € bruts mensuels
 - 5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses
 - 1,8 cotisant pour 1 retraité
+
+## Source
+
+[COR, les chiffres-clés du système de retraite](https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p)
+
+:::
+
+::: {.lang-en}
+
+## The figures for 2025
+
+- 18.2 million pensioners
+- An average pension of €1,790 gross per month
+- A €5 billion deficit: €417 billion in revenue and €422 billion in spending
+- 1.8 contributors for every pensioner
+
+## Source
+
+[French Pensions Advisory Council (COR), key figures](https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p) (in French)
+
+:::
 
 <!-- ## Et ailleurs ? -->
 
@@ -34,7 +57,3 @@ library(tidyverse)
 <!-- ``` -->
 
 <!-- Ce graphique additionne les retraites publiques et privées. -->
-
-## Source
-
-[COR, les chiffres-clés du système de retraite](https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p)

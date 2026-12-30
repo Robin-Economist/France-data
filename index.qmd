@@ -2,7 +2,16 @@
 title: "Accueil"
 ---
 
-La France comparée aux autres pays, avec les sources.
+::: {.lang-fr}
+Les retraites et l'héritage expliqués, avec les sources.
 
 - [Retraite](retraite.qmd)
 - [Héritage](heritage.qmd)
+:::
+
+::: {.lang-en}
+Pensions and inheritance explained, with sources.
+
+- [Pensions](retraite.qmd)
+- [Inheritance](heritage.qmd)
+:::

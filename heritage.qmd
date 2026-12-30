@@ -3,6 +3,8 @@ title: "Héritage"
 subtitle: "Que reçoit-on, et que paie-t-on ?"
 ---
 
+::: {.lang-fr}
+
 ## Que reçoit-on en héritage ?
 
 ::: {layout-ncol=3}
@@ -45,11 +47,64 @@ Chaque taux ne s'applique qu'à sa tranche, soit environ **8 200 €** d'impôt,
 c'est-à-dire 5,5 % de la somme reçue.
 :::
 
-<!-- ## Et ailleurs ? -->
-
-<!-- Les droits de succession et de donation représentent **0,6 % du PIB** en France, contre environ 0,3 % en moyenne dans l'OCDE. -->
-
 ## Sources
 
 - Conseil d'analyse économique, [note n° 69](https://www.cae-eco.fr), décembre 2021
 - Ministère de l'Économie, [Droits de succession : que devez-vous payer sur votre part ?](https://www.economie.gouv.fr/particuliers/preparer-ma-retraite-et-ma-succession/droits-de-succession-que-devez-vous-payer-sur-votre-part)
+
+:::
+
+::: {.lang-en}
+
+## What do people inherit?
+
+::: {layout-ncol=3}
+::: {.callout-note appearance="simple"}
+**Less than €70,000**: what half of people receive over their lifetime. Many receive nothing.
+:::
+
+::: {.callout-note appearance="simple"}
+**About €13 million**: what the top 0.1% of heirs receive, or 180 times the median inheritance.
+:::
+
+::: {.callout-note appearance="simple"}
+**Barely 10%**: what this top 0.1% pays on average on what it received.
+:::
+:::
+
+## What does a child pay?
+
+When a parent dies, each child pays no tax on the first **€100,000** they receive (the tax-free allowance).
+
+> Taxable share = taxable estate - personal allowance
+
+The following rates then apply:
+
+| Band of the taxable share   | Rate |
+|:----------------------------|-----:|
+| Up to €8,072                |   5% |
+| From €8,072 to €12,109      |  10% |
+| From €12,109 to €15,932     |  15% |
+| From €15,932 to €552,324    |  20% |
+| From €552,324 to €902,838   |  30% |
+| From €902,838 to €1,805,677 |  40% |
+| Above €1,805,677            |  45% |
+
+::: {.callout-tip}
+## Example: a child receives €150,000 from one parent
+
+Take away €100,000: €50,000 remains taxable.
+Each rate applies only to its own band, giving about **€8,200** in tax,
+that is, 5.5% of the amount received.
+:::
+
+## Sources
+
+- French Council of Economic Analysis (CAE), [Note no. 69](https://www.cae-eco.fr), December 2021 (in French)
+- French Ministry of the Economy, [Inheritance tax: what must you pay on your share?](https://www.economie.gouv.fr/particuliers/preparer-ma-retraite-et-ma-succession/droits-de-succession-que-devez-vous-payer-sur-votre-part) (in French)
+
+:::
+
+<!-- ## Et ailleurs ? -->
+
+<!-- Les droits de succession et de donation représentent **0,6 % du PIB** en France, contre environ 0,3 % en moyenne dans l'OCDE. -->
