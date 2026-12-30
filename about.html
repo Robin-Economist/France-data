@@ -190,6 +190,63 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 </main> <!-- /main -->
+<style>
+body .lang-en { display: none !important; }
+body.en-mode .lang-en { display: block !important; }
+body.en-mode .lang-en[style*="flex"], body.en-mode .lang-en .quarto-layout-row { display: flex !important; }
+body.en-mode .lang-fr { display: none !important; }
+#lang-switch { display: flex; gap: 8px; margin-left: auto; margin-right: 12px; order: 20; }
+#lang-switch button { border: 2px solid transparent; border-radius: 4px; padding: 1px; background: none; cursor: pointer; line-height: 0; }
+#lang-switch button[aria-pressed="true"] { border-color: #2780e3; }
+</style>
+<script>
+(function () {
+  // Textes du menu et des titres : ajouter une ligne pour chaque nouvelle page
+  var words = {
+    "Accueil": "Home",
+    "Retraite": "Pensions",
+    "Héritage": "Inheritance",
+    "Que reçoit-on, et que paie-t-on ?": "What do people receive, and what do they pay?"
+  };
+  var flags = {
+    fr: '<svg width="30" height="20" viewBox="0 0 3 2"><rect width="3" height="2" fill="#fff"/><rect width="1" height="2" fill="#002654"/><rect x="2" width="1" height="2" fill="#ce1126"/></svg>',
+    en: '<svg width="30" height="20" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg>'
+  };
+  function setLang(lang) {
+    var en = lang === "en";
+    document.body.classList.toggle("en-mode", en);
+    document.documentElement.lang = lang;
+    document.querySelectorAll("h1.title, p.subtitle, .navbar .menu-text").forEach(function (el) {
+      if (!el.dataset.fr) el.dataset.fr = el.textContent.trim();
+      el.textContent = en && words[el.dataset.fr] ? words[el.dataset.fr] : el.dataset.fr;
+    });
+    document.querySelectorAll("#TOC a").forEach(function (a) {
+      var target = document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+      var hidden = target && target.closest(en ? ".lang-fr" : ".lang-en");
+      a.parentElement.style.display = hidden ? "none" : "";
+    });
+    document.querySelectorAll("#lang-switch button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  var box = document.createElement("div");
+  box.id = "lang-switch";
+  [["fr", "Français"], ["en", "English"]].forEach(function (l) {
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.lang = l[0]; b.title = l[1];
+    b.setAttribute("aria-label", l[1]); b.innerHTML = flags[l[0]];
+    b.addEventListener("click", function () { setLang(l[0]); });
+    box.appendChild(b);
+  });
+  var nav = document.querySelector(".navbar-container") || document.body;
+  var search = document.getElementById("quarto-search");
+  if (search && search.parentElement === nav) { nav.insertBefore(box, search); box.style.order = getComputedStyle(search).order; } else { nav.appendChild(box); }
+  var saved = "fr";
+  try { saved = localStorage.getItem("lang") || "fr"; } catch (e) {}
+  setLang(saved);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

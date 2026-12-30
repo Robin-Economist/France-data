@@ -119,15 +119,8 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#les-chiffres-en-2025" id="toc-les-chiffres-en-2025" class="nav-link active" data-scroll-target="#les-chiffres-en-2025">Les chiffres en 2025</a></li>
-  <li><a href="#source" id="toc-source" class="nav-link" data-scroll-target="#source">Source</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -151,6 +144,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="lang-fr">
 <section id="les-chiffres-en-2025" class="level2">
 <h2 class="anchored" data-anchor-id="les-chiffres-en-2025">Les chiffres en 2025</h2>
 <ul>
@@ -159,6 +153,27 @@ ul.task-list li input[type="checkbox"] {
 <li>5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses</li>
 <li>1,8 cotisant pour 1 retraité</li>
 </ul>
+</section>
+<section id="source" class="level2">
+<h2 class="anchored" data-anchor-id="source">Source</h2>
+<p><a href="https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p">COR, les chiffres-clés du système de retraite</a></p>
+</section>
+</div>
+<div class="lang-en">
+<section id="the-figures-for-2025" class="level2">
+<h2 class="anchored" data-anchor-id="the-figures-for-2025">The figures for 2025</h2>
+<ul>
+<li>18.2 million pensioners</li>
+<li>An average pension of €1,790 gross per month</li>
+<li>A €5 billion deficit: €417 billion in revenue and €422 billion in spending</li>
+<li>1.8 contributors for every pensioner</li>
+</ul>
+</section>
+<section id="source-1" class="level2">
+<h2 class="anchored" data-anchor-id="source-1">Source</h2>
+<p><a href="https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p">French Pensions Advisory Council (COR), key figures</a> (in French)</p>
+</section>
+</div>
 <!-- ## Et ailleurs ? -->
 <!-- ```{r} -->
 <!-- #| echo: false -->
@@ -176,15 +191,67 @@ ul.task-list li input[type="checkbox"] {
 <!--   theme_minimal(base_size = 13) -->
 <!-- ``` -->
 <!-- Ce graphique additionne les retraites publiques et privées. -->
-</section>
-<section id="source" class="level2">
-<h2 class="anchored" data-anchor-id="source">Source</h2>
-<p><a href="https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p">COR, les chiffres-clés du système de retraite</a></p>
 
 
-</section>
 
 </main> <!-- /main -->
+<style>
+body .lang-en { display: none !important; }
+body.en-mode .lang-en { display: block !important; }
+body.en-mode .lang-en[style*="flex"], body.en-mode .lang-en .quarto-layout-row { display: flex !important; }
+body.en-mode .lang-fr { display: none !important; }
+#lang-switch { display: flex; gap: 8px; margin-left: auto; margin-right: 12px; order: 20; }
+#lang-switch button { border: 2px solid transparent; border-radius: 4px; padding: 1px; background: none; cursor: pointer; line-height: 0; }
+#lang-switch button[aria-pressed="true"] { border-color: #2780e3; }
+</style>
+<script>
+(function () {
+  // Textes du menu et des titres : ajouter une ligne pour chaque nouvelle page
+  var words = {
+    "Accueil": "Home",
+    "Retraite": "Pensions",
+    "Héritage": "Inheritance",
+    "Que reçoit-on, et que paie-t-on ?": "What do people receive, and what do they pay?"
+  };
+  var flags = {
+    fr: '<svg width="30" height="20" viewBox="0 0 3 2"><rect width="3" height="2" fill="#fff"/><rect width="1" height="2" fill="#002654"/><rect x="2" width="1" height="2" fill="#ce1126"/></svg>',
+    en: '<svg width="30" height="20" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg>'
+  };
+  function setLang(lang) {
+    var en = lang === "en";
+    document.body.classList.toggle("en-mode", en);
+    document.documentElement.lang = lang;
+    document.querySelectorAll("h1.title, p.subtitle, .navbar .menu-text").forEach(function (el) {
+      if (!el.dataset.fr) el.dataset.fr = el.textContent.trim();
+      el.textContent = en && words[el.dataset.fr] ? words[el.dataset.fr] : el.dataset.fr;
+    });
+    document.querySelectorAll("#TOC a").forEach(function (a) {
+      var target = document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+      var hidden = target && target.closest(en ? ".lang-fr" : ".lang-en");
+      a.parentElement.style.display = hidden ? "none" : "";
+    });
+    document.querySelectorAll("#lang-switch button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  var box = document.createElement("div");
+  box.id = "lang-switch";
+  [["fr", "Français"], ["en", "English"]].forEach(function (l) {
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.lang = l[0]; b.title = l[1];
+    b.setAttribute("aria-label", l[1]); b.innerHTML = flags[l[0]];
+    b.addEventListener("click", function () { setLang(l[0]); });
+    box.appendChild(b);
+  });
+  var nav = document.querySelector(".navbar-container") || document.body;
+  var search = document.getElementById("quarto-search");
+  if (search && search.parentElement === nav) { nav.insertBefore(box, search); box.style.order = getComputedStyle(search).order; } else { nav.appendChild(box); }
+  var saved = "fr";
+  try { saved = localStorage.getItem("lang") || "fr"; } catch (e) {}
+  setLang(saved);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

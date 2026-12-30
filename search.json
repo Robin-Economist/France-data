@@ -39,14 +39,14 @@
     "href": "index.html",
     "title": "Accueil",
     "section": "",
-    "text": "La France comparée aux autres pays, avec les sources.\n\nRetraite\nHéritage"
+    "text": "Les retraites et l’héritage expliqués, avec les sources.\n\nRetraite\nHéritage\n\n\n\nPensions and inheritance explained, with sources.\n\nPensions\nInheritance"
   },
   {
     "objectID": "retraite.html",
     "href": "retraite.html",
     "title": "Retraite",
     "section": "",
-    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité"
+    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité\n\n\n\n\nCOR, les chiffres-clés du système de retraite"
   },
   {
     "objectID": "retraite.html#les-chiffres-en-2025",
@@ -59,15 +59,29 @@
     "objectID": "retraite.html#source",
     "href": "retraite.html#source",
     "title": "Retraite",
+    "section": "",
+    "text": "COR, les chiffres-clés du système de retraite"
+  },
+  {
+    "objectID": "retraite.html#the-figures-for-2025",
+    "href": "retraite.html#the-figures-for-2025",
+    "title": "Retraite",
+    "section": "The figures for 2025",
+    "text": "The figures for 2025\n\n18.2 million pensioners\nAn average pension of €1,790 gross per month\nA €5 billion deficit: €417 billion in revenue and €422 billion in spending\n1.8 contributors for every pensioner"
+  },
+  {
+    "objectID": "retraite.html#source-1",
+    "href": "retraite.html#source-1",
+    "title": "Retraite",
     "section": "Source",
-    "text": "Source\nCOR, les chiffres-clés du système de retraite"
+    "text": "Source\nFrench Pensions Advisory Council (COR), key figures (in French)"
   },
   {
     "objectID": "heritage.html",
     "href": "heritage.html",
     "title": "Héritage",
     "section": "",
-    "text": "Moins de 70 000 € : ce que la moitié des gens reçoivent au cours de leur vie. Beaucoup ne reçoivent rien.\n\n\n\n\n\n\n\n\n\n\n\nEnviron 13 millions d’euros : ce que reçoivent les 0,1 % les mieux lotis, soit 180 fois l’héritage médian.\n\n\n\n\n\n\n\n\n\n\n\nÀ peine 10 % : ce que ce top 0,1 % paie en moyenne sur ce qu’il a reçu."
+    "text": "Moins de 70 000 € : ce que la moitié des gens reçoivent au cours de leur vie. Beaucoup ne reçoivent rien.\n\n\n\n\n\n\n\n\n\n\n\nEnviron 13 millions d’euros : ce que reçoivent les 0,1 % les mieux lotis, soit 180 fois l’héritage médian.\n\n\n\n\n\n\n\n\n\n\n\nÀ peine 10 % : ce que ce top 0,1 % paie en moyenne sur ce qu’il a reçu.\n\n\n\n\n\n\n\n\n\nAu décès d’un parent, chaque enfant ne paie pas d’impôt sur les premiers 100 000 € qu’il reçoit (l’abattement).\n\nPart taxable = actif successoral taxable – abattement personnel\n\nS’ensuit le barème suivant :\n\n\n\nTranche de la part taxable\nTaux\n\n\n\n\nN’excédant pas 8 072 €\n5 %\n\n\nEntre 8 072 € et 12 109 €\n10 %\n\n\nEntre 12 109 € et 15 932 €\n15 %\n\n\nEntre 15 932 € et 552 324 €\n20 %\n\n\nEntre 552 324 € et 902 838 €\n30 %\n\n\nEntre 902 838 € et 1 805 677 €\n40 %\n\n\nSupérieur à 1 805 677 €\n45 %\n\n\n\n\n\n\n\n\n\nTipExemple : un enfant reçoit 150 000 € d’un parent\n\n\n\nOn retire 100 000 € : il reste 50 000 € taxables. Chaque taux ne s’applique qu’à sa tranche, soit environ 8 200 € d’impôt, c’est-à-dire 5,5 % de la somme reçue.\n\n\n\n\n\n\nConseil d’analyse économique, note n° 69, décembre 2021\nMinistère de l’Économie, Droits de succession : que devez-vous payer sur votre part ?"
   },
   {
     "objectID": "heritage.html#que-reçoit-on-en-héritage",
@@ -80,15 +94,36 @@
     "objectID": "heritage.html#que-paie-un-enfant",
     "href": "heritage.html#que-paie-un-enfant",
     "title": "Héritage",
-    "section": "Que paie un enfant ?",
-    "text": "Que paie un enfant ?\nAu décès d’un parent, chaque enfant ne paie pas d’impôt sur les premiers 100 000 € qu’il reçoit (l’abattement).\n\nPart taxable = actif successoral taxable – abattement personnel\n\nS’ensuit le barème suivant :\n\n\n\nTranche de la part taxable\nTaux\n\n\n\n\nN’excédant pas 8 072 €\n5 %\n\n\nEntre 8 072 € et 12 109 €\n10 %\n\n\nEntre 12 109 € et 15 932 €\n15 %\n\n\nEntre 15 932 € et 552 324 €\n20 %\n\n\nEntre 552 324 € et 902 838 €\n30 %\n\n\nEntre 902 838 € et 1 805 677 €\n40 %\n\n\nSupérieur à 1 805 677 €\n45 %\n\n\n\n\n\n\n\n\n\nTipExemple : un enfant reçoit 150 000 € d’un parent\n\n\n\nOn retire 100 000 € : il reste 50 000 € taxables. Chaque taux ne s’applique qu’à sa tranche, soit environ 8 200 € d’impôt, c’est-à-dire 5,5 % de la somme reçue."
+    "section": "",
+    "text": "Au décès d’un parent, chaque enfant ne paie pas d’impôt sur les premiers 100 000 € qu’il reçoit (l’abattement).\n\nPart taxable = actif successoral taxable – abattement personnel\n\nS’ensuit le barème suivant :\n\n\n\nTranche de la part taxable\nTaux\n\n\n\n\nN’excédant pas 8 072 €\n5 %\n\n\nEntre 8 072 € et 12 109 €\n10 %\n\n\nEntre 12 109 € et 15 932 €\n15 %\n\n\nEntre 15 932 € et 552 324 €\n20 %\n\n\nEntre 552 324 € et 902 838 €\n30 %\n\n\nEntre 902 838 € et 1 805 677 €\n40 %\n\n\nSupérieur à 1 805 677 €\n45 %\n\n\n\n\n\n\n\n\n\nTipExemple : un enfant reçoit 150 000 € d’un parent\n\n\n\nOn retire 100 000 € : il reste 50 000 € taxables. Chaque taux ne s’applique qu’à sa tranche, soit environ 8 200 € d’impôt, c’est-à-dire 5,5 % de la somme reçue."
   },
   {
     "objectID": "heritage.html#sources",
     "href": "heritage.html#sources",
     "title": "Héritage",
+    "section": "",
+    "text": "Conseil d’analyse économique, note n° 69, décembre 2021\nMinistère de l’Économie, Droits de succession : que devez-vous payer sur votre part ?"
+  },
+  {
+    "objectID": "heritage.html#what-do-people-inherit",
+    "href": "heritage.html#what-do-people-inherit",
+    "title": "Héritage",
+    "section": "What do people inherit?",
+    "text": "What do people inherit?\n\n\n\n\n\n\n\n\n\nLess than €70,000: what half of people receive over their lifetime. Many receive nothing.\n\n\n\n\n\n\n\n\n\n\n\nAbout €13 million: what the top 0.1% of heirs receive, or 180 times the median inheritance.\n\n\n\n\n\n\n\n\n\n\n\nBarely 10%: what this top 0.1% pays on average on what it received."
+  },
+  {
+    "objectID": "heritage.html#what-does-a-child-pay",
+    "href": "heritage.html#what-does-a-child-pay",
+    "title": "Héritage",
+    "section": "What does a child pay?",
+    "text": "What does a child pay?\nWhen a parent dies, each child pays no tax on the first €100,000 they receive (the tax-free allowance).\n\nTaxable share = taxable estate - personal allowance\n\nThe following rates then apply:\n\n\n\nBand of the taxable share\nRate\n\n\n\n\nUp to €8,072\n5%\n\n\nFrom €8,072 to €12,109\n10%\n\n\nFrom €12,109 to €15,932\n15%\n\n\nFrom €15,932 to €552,324\n20%\n\n\nFrom €552,324 to €902,838\n30%\n\n\nFrom €902,838 to €1,805,677\n40%\n\n\nAbove €1,805,677\n45%\n\n\n\n\n\n\n\n\n\nTipExample: a child receives €150,000 from one parent\n\n\n\nTake away €100,000: €50,000 remains taxable. Each rate applies only to its own band, giving about €8,200 in tax, that is, 5.5% of the amount received."
+  },
+  {
+    "objectID": "heritage.html#sources-1",
+    "href": "heritage.html#sources-1",
+    "title": "Héritage",
     "section": "Sources",
-    "text": "Sources\n\nConseil d’analyse économique, note n° 69, décembre 2021\nMinistère de l’Économie, Droits de succession : que devez-vous payer sur votre part ?"
+    "text": "Sources\n\nFrench Council of Economic Analysis (CAE), Note no. 69, December 2021 (in French)\nFrench Ministry of the Economy, Inheritance tax: what must you pay on your share? (in French)"
   },
   {
     "objectID": "about.html",
