@@ -1,0 +1,8 @@
+---
+title: "Accueil"
+---
+
+La France comparée aux autres pays, avec les sources.
+
+- [Retraite](retraite.qmd)
+- [Héritage](heritage.qmd)

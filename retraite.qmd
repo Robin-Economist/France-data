@@ -1,0 +1,40 @@
+---
+title: "Retraite"
+---
+
+```{r}
+#| include: false
+library(tidyverse)
+```
+
+## Les chiffres en 2025
+
+- 18,2 millions de retraités
+- Une pension moyenne de 1 790 € bruts mensuels
+- 5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses
+- 1,8 cotisant pour 1 retraité
+
+<!-- ## Et ailleurs ? -->
+
+<!-- ```{r} -->
+<!-- #| echo: false -->
+<!-- retraites <- tribble( -->
+<!--   ~pays, ~part, -->
+<!--   "Italie", 17.0, "France", 14.3, "États-Unis", 13.6, "Espagne", 13.0, -->
+<!--   "Belgique", 12.9, "Japon", 12.3, "Allemagne", 12.3, "Suède", 12.3, -->
+<!--   "Royaume-Uni", 10.8, "Pays-Bas", 10.6, "Canada", 10.1 -->
+<!-- ) -->
+
+<!-- ggplot(retraites, aes(part, reorder(pays, part), fill = pays == "France")) + -->
+<!--   geom_col(show.legend = FALSE) + -->
+<!--   scale_fill_manual(values = c("grey70", "#e6824d")) + -->
+<!--   labs(title = "Dépenses de retraite en % du PIB (2021)", -->
+<!--        x = NULL, y = NULL, caption = "Source : OCDE, reprise par le COR") + -->
+<!--   theme_minimal(base_size = 13) -->
+<!-- ``` -->
+
+<!-- Ce graphique additionne les retraites publiques et privées. -->
+
+## Source
+
+[COR, les chiffres-clés du système de retraite](https://infogram.com/fiche1chiffrescles-1h0n25ory38rl4p)

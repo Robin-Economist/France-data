@@ -1,0 +1,55 @@
+---
+title: "Héritage"
+subtitle: "Que reçoit-on, et que paie-t-on ?"
+---
+
+## Que reçoit-on en héritage ?
+
+::: {layout-ncol=3}
+::: {.callout-note appearance="simple"}
+**Moins de 70 000 €** : ce que la moitié des gens reçoivent au cours de leur vie. Beaucoup ne reçoivent rien.
+:::
+
+::: {.callout-note appearance="simple"}
+**Environ 13 millions d'euros** : ce que reçoivent les 0,1 % les mieux lotis, soit 180 fois l'héritage médian.
+:::
+
+::: {.callout-note appearance="simple"}
+**À peine 10 %** : ce que ce top 0,1 % paie en moyenne sur ce qu'il a reçu.
+:::
+:::
+
+## Que paie un enfant ?
+
+Au décès d'un parent, chaque enfant ne paie pas d'impôt sur les premiers **100 000 €** qu'il reçoit (l'abattement).
+
+> Part taxable = actif successoral taxable – abattement personnel
+
+S'ensuit le barème suivant :
+
+| Tranche de la part taxable           | Taux |
+|:-------------------------------------|-----:|
+| N'excédant pas 8 072 €               |  5 % |
+| Entre 8 072 € et 12 109 €            | 10 % |
+| Entre 12 109 € et 15 932 €           | 15 % |
+| Entre 15 932 € et 552 324 €          | 20 % |
+| Entre 552 324 € et 902 838 €         | 30 % |
+| Entre 902 838 € et 1 805 677 €       | 40 % |
+| Supérieur à 1 805 677 €              | 45 % |
+
+::: {.callout-tip}
+## Exemple : un enfant reçoit 150 000 € d'un parent
+
+On retire 100 000 € : il reste 50 000 € taxables.
+Chaque taux ne s'applique qu'à sa tranche, soit environ **8 200 €** d'impôt,
+c'est-à-dire 5,5 % de la somme reçue.
+:::
+
+<!-- ## Et ailleurs ? -->
+
+<!-- Les droits de succession et de donation représentent **0,6 % du PIB** en France, contre environ 0,3 % en moyenne dans l'OCDE. -->
+
+## Sources
+
+- Conseil d'analyse économique, [note n° 69](https://www.cae-eco.fr), décembre 2021
+- Ministère de l'Économie, [Droits de succession : que devez-vous payer sur votre part ?](https://www.economie.gouv.fr/particuliers/preparer-ma-retraite-et-ma-succession/droits-de-succession-que-devez-vous-payer-sur-votre-part)
