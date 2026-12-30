@@ -1,80 +1,10 @@
 [
   {
-    "objectID": "english.html",
-    "href": "english.html",
-    "title": "France in figures",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "18.2 million pensioners\nAn average pension of €1,790 gross per month\nA €5 billion deficit: €417 billion in revenue and €422 billion in spending\n1.8 contributors for every pensioner\n\nSource: French Pensions Advisory Council (COR), key figures (in French)"
-  },
-  {
-    "objectID": "english.html#pensions-the-figures-for-2025",
-    "href": "english.html#pensions-the-figures-for-2025",
-    "title": "France in figures",
-    "section": "",
-    "text": "18.2 million pensioners\nAn average pension of €1,790 gross per month\nA €5 billion deficit: €417 billion in revenue and €422 billion in spending\n1.8 contributors for every pensioner\n\nSource: French Pensions Advisory Council (COR), key figures (in French)"
-  },
-  {
-    "objectID": "english.html#inheritance-what-do-people-receive",
-    "href": "english.html#inheritance-what-do-people-receive",
-    "title": "France in figures",
-    "section": "Inheritance: what do people receive?",
-    "text": "Inheritance: what do people receive?\n\n\n\n\n\n\n\n\n\nLess than €70,000: what half of people receive over their lifetime. Many receive nothing.\n\n\n\n\n\n\n\n\n\n\n\nAbout €13 million: what the top 0.1% of heirs receive, or 180 times the median inheritance.\n\n\n\n\n\n\n\n\n\n\n\nBarely 10%: what this top 0.1% pays on average on what it received."
-  },
-  {
-    "objectID": "english.html#what-does-a-child-pay",
-    "href": "english.html#what-does-a-child-pay",
-    "title": "France in figures",
-    "section": "What does a child pay?",
-    "text": "What does a child pay?\nWhen a parent dies, each child pays no tax on the first €100,000 they receive (the tax-free allowance).\n\nTaxable share = taxable estate - personal allowance\n\nThe following rates then apply:\n\n\n\nBand of the taxable share\nRate\n\n\n\n\nUp to €8,072\n5%\n\n\nFrom €8,072 to €12,109\n10%\n\n\nFrom €12,109 to €15,932\n15%\n\n\nFrom €15,932 to €552,324\n20%\n\n\nFrom €552,324 to €902,838\n30%\n\n\nFrom €902,838 to €1,805,677\n40%\n\n\nAbove €1,805,677\n45%\n\n\n\n\n\n\n\n\n\nTipExample: a child receives €150,000 from one parent\n\n\n\nTake away €100,000: €50,000 remains taxable. Each rate applies only to its own band, giving about €8,200 in tax, that is, 5.5% of the amount received."
-  },
-  {
-    "objectID": "english.html#sources",
-    "href": "english.html#sources",
-    "title": "France in figures",
-    "section": "Sources",
-    "text": "Sources\n\nFrench Council of Economic Analysis (CAE), Note no. 69, December 2021 (in French)\nFrench Ministry of the Economy, Inheritance tax: what must you pay on your share? (in French)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Accueil",
-    "section": "",
-    "text": "Les retraites et l’héritage expliqués, avec les sources.\n\nRetraite\nHéritage\n\n\n\nPensions and inheritance explained, with sources.\n\nPensions\nInheritance"
-  },
-  {
-    "objectID": "retraite.html",
-    "href": "retraite.html",
-    "title": "Retraite",
-    "section": "",
-    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité\n\n\n\n\nCOR, les chiffres-clés du système de retraite"
-  },
-  {
-    "objectID": "retraite.html#les-chiffres-en-2025",
-    "href": "retraite.html#les-chiffres-en-2025",
-    "title": "Retraite",
-    "section": "",
-    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité"
-  },
-  {
-    "objectID": "retraite.html#source",
-    "href": "retraite.html#source",
-    "title": "Retraite",
-    "section": "",
-    "text": "COR, les chiffres-clés du système de retraite"
-  },
-  {
-    "objectID": "retraite.html#the-figures-for-2025",
-    "href": "retraite.html#the-figures-for-2025",
-    "title": "Retraite",
-    "section": "The figures for 2025",
-    "text": "The figures for 2025\n\n18.2 million pensioners\nAn average pension of €1,790 gross per month\nA €5 billion deficit: €417 billion in revenue and €422 billion in spending\n1.8 contributors for every pensioner"
-  },
-  {
-    "objectID": "retraite.html#source-1",
-    "href": "retraite.html#source-1",
-    "title": "Retraite",
-    "section": "Source",
-    "text": "Source\nFrench Pensions Advisory Council (COR), key figures (in French)"
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   },
   {
     "objectID": "heritage.html",
@@ -126,10 +56,45 @@
     "text": "Sources\n\nFrench Council of Economic Analysis (CAE), Note no. 69, December 2021 (in French)\nFrench Ministry of the Economy, Inheritance tax: what must you pay on your share? (in French)"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "retraite.html",
+    "href": "retraite.html",
+    "title": "Retraite",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité\n\n\n\n\nCOR, les chiffres-clés du système de retraite"
+  },
+  {
+    "objectID": "retraite.html#les-chiffres-en-2025",
+    "href": "retraite.html#les-chiffres-en-2025",
+    "title": "Retraite",
+    "section": "",
+    "text": "18,2 millions de retraités\nUne pension moyenne de 1 790 € bruts mensuels\n5 milliards de déficit : 417 milliards de ressources et 422 milliards de dépenses\n1,8 cotisant pour 1 retraité"
+  },
+  {
+    "objectID": "retraite.html#source",
+    "href": "retraite.html#source",
+    "title": "Retraite",
+    "section": "",
+    "text": "COR, les chiffres-clés du système de retraite"
+  },
+  {
+    "objectID": "retraite.html#the-figures-for-2025",
+    "href": "retraite.html#the-figures-for-2025",
+    "title": "Retraite",
+    "section": "The figures for 2025",
+    "text": "The figures for 2025\n\n18.2 million pensioners\nAn average pension of €1,790 gross per month\nA €5 billion deficit: €417 billion in revenue and €422 billion in spending\n1.8 contributors for every pensioner"
+  },
+  {
+    "objectID": "retraite.html#source-1",
+    "href": "retraite.html#source-1",
+    "title": "Retraite",
+    "section": "Source",
+    "text": "Source\nFrench Pensions Advisory Council (COR), key figures (in French)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Accueil",
+    "section": "",
+    "text": "Les retraites et l’héritage expliqués, avec les sources.\n\nRetraite\nHéritage\n\n\n\nPensions and inheritance explained, with sources.\n\nPensions\nInheritance"
   }
 ]
